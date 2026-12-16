@@ -1,40 +1,25 @@
-```console
-guest@internet:~$ ssh huzaif@earth
-Welcome to huzaif.space
-huzaif@earth:~$ whoami
-```
+# Mohammed Huzaif Fahad
 
-### Mohammed Huzaif Fahad
+Software engineer in Bengaluru with 4 years in production, all at Codewave. I work on Go backend and infrastructure for a GPU cloud's control plane, and on production support, billing and the Go backend for Packet AI, a GPU cloud built on it.
 
-Go backend and infrastructure engineer in Bengaluru. I work on the load-bearing parts of cloud platforms: storage orchestration, cluster databases, high availability and billing. Before that I shipped Flutter apps, and I still do as founding engineer of OutRoute.
+## What I've built
 
-Most of my day job lives in private repos, so this page is the short version. The longer one is at **[huzaif.space](https://huzaif.space)**.
+- Cut VM provisioning from about 80 s to 20–30 s by writing only the image's real data at create and moving vDisk zeroing to deletion.
+- Owned the MariaDB-to-DQLite (Raft) migration, now in production use. The proof of concept showed no data loss under quorum loss and failover.
+- Built control-plane high availability with etcd leader election and quorum-guarded DQLite membership, then led the follow-on work that cut control-plane VM failover from about 4–6 minutes to 1.5–2 minutes.
+- Wrote Go storage orchestration over MD RAID with automatic repair of failed replicas, multi-node KVM clustering, and moved metrics from RRD to Prometheus.
+- Before that: Flutter intern at 18, then mobile team lead.
 
-```console
-huzaif@earth:~$ ls ~/projects
-```
+Most of this is client work in private repositories, so this profile shows less than I've shipped. The details are on [huzaif.space](https://huzaif.space).
 
-- **[OutRoute](https://outroute.co.in)**, a travel and experiences app. I'm the only engineer: a Go API on the standard library with PostgreSQL, Redis, WebSocket chat and streamed LLM itineraries, plus the Flutter app and a React console for agencies.
-- **[House of Football](https://houseoffootball.in)**, a grassroots football platform I co-founded. I built most of the Go backend, including moderated real-time match-day chat over Centrifugo, load-tested with k6.
-- **[CodeScout](https://codescout.tech)**, an open-source, self-hosted logging tool for Flutter developers. I contributed a merged fix to its log search.
+In public: [raft-kv](https://github.com/huzaif-fahad/raft-kv), a small Raft-replicated key-value store with a failover demo, and [healthd](https://github.com/huzaif-fahad/healthd), a health-check daemon that exports Prometheus metrics.
 
-```console
-huzaif@earth:~$ cat ~/.stack
-```
+Open source: [CodeScout](https://github.com/getcodescout/code_scout/pull/3), a self-hosted logging tool for Flutter. I did design work with its author and had a fix to log search merged.
 
-**Go** · PostgreSQL · MariaDB · DQLite / Raft · etcd · Redis · KVM / libvirt · cloud-init · Linux & systemd · Prometheus · Docker · Flutter
+## Open to
 
-```console
-huzaif@earth:~$ cat ~/now
-```
+Software, backend, infrastructure, platform and technical program management roles. Remote with EU/US overlap, or in Bengaluru.
 
-- **Playing:** The Witcher 3 (next-gen remaster), Black Myth: Wukong
-- **Reading:** *The Beginning of Infinity* by David Deutsch, *The Three-Body Problem* by Liu Cixin
+## Contact
 
-```console
-huzaif@earth:~$ cat ~/contact
-```
-
-[huzaif.space](https://huzaif.space) · [LinkedIn](https://linkedin.com/in/huxaif) · [mohammedhuzaiffahadmhf@gmail.com](mailto:mohammedhuzaiffahadmhf@gmail.com) · [Resume (PDF)](https://huzaif.space/resume)
-
-I am open to any like-minded collab.
+[hello@huzaif.space](mailto:hello@huzaif.space) · [LinkedIn](https://linkedin.com/in/huxaif) · [huzaif.space](https://huzaif.space)
